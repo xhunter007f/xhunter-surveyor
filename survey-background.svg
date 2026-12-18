@@ -1,51 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
 <defs>
- <linearGradient id="night" x2="0" y2="1"><stop stop-color="#061629"/><stop offset=".55" stop-color="#0a3150"/><stop offset="1" stop-color="#04101d"/></linearGradient>
- <linearGradient id="body" x2="1" y2="1"><stop stop-color="#c9e4ee"/><stop offset=".4" stop-color="#397d9d"/><stop offset="1" stop-color="#10283e"/></linearGradient>
- <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffd66b"/><stop offset="1" stop-color="#a96c20"/></linearGradient>
- <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#41c8ff" stroke-opacity=".2" stroke-width="1.5"/></pattern>
- <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8f5ff"/><stop offset=".45" stop-color="#38bde9"/><stop offset="1" stop-color="#11618c"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#74f4ff"/><stop offset="1" stop-color="#0876b8"/></linearGradient>
+ <pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M70 0H0V70" stroke="#46c9f5" stroke-opacity=".19" stroke-width="1.4"/></pattern>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
-<rect width="1600" height="1000" fill="url(#night)"/><rect width="1600" height="1000" fill="url(#grid)"/>
-<g fill="none" stroke="#36bdf3" stroke-width="3" opacity=".25">
- <path d="M-80 180Q100 30 280 160T650 145T1030 160T1400 120T1700 170"/><path d="M-80 220Q100 70 280 200T650 185T1030 200T1400 160T1700 210"/>
- <path d="M-100 730Q120 570 330 710T720 690T1100 720T1500 650T1700 700"/><path d="M-100 780Q120 620 330 760T720 740T1100 770T1500 700T1700 750"/>
- <path d="M-100 830Q120 670 330 810T720 790T1100 820T1500 750T1700 800"/>
+<rect width="1600" height="1000" fill="url(#grid)" opacity=".72"/>
+<!-- survey grid / contours -->
+<g stroke="#42c8f3" stroke-width="3" opacity=".35">
+ <path d="M0 770 260 690 510 740 770 630 1030 680 1280 560 1600 610"/>
+ <path d="M0 825 260 745 510 795 770 685 1030 735 1280 615 1600 665"/>
+ <path d="M80 0V1000M300 0V1000M520 0V1000M740 0V1000M960 0V1000M1180 0V1000M1400 0V1000" stroke-opacity=".12"/>
+ <circle cx="260" cy="690" r="13"/><circle cx="510" cy="740" r="13"/><circle cx="770" cy="630" r="13"/><circle cx="1030" cy="680" r="13"/><circle cx="1280" cy="560" r="13"/>
 </g>
-<!-- survey plan -->
-<g transform="translate(95 260)" opacity=".8">
- <path d="M0 35L360 0 410 310 45 350Z" fill="#071b2c" stroke="#51cfff" stroke-width="4"/>
- <path d="M45 290L110 70 210 125 315 45 360 260 225 305Z" fill="#0b3551" fill-opacity=".75" stroke="#6adfff" stroke-width="4"/>
- <path d="M110 70L225 305M210 125L45 290M315 45L225 305" stroke="#5edcff" stroke-width="3" stroke-dasharray="10 9"/>
- <g fill="#ffe28b" stroke="#0c2b43" stroke-width="4"><circle cx="110" cy="70" r="10"/><circle cx="210" cy="125" r="10"/><circle cx="315" cy="45" r="10"/><circle cx="225" cy="305" r="10"/></g>
- <g fill="#a8eaff" font-family="monospace" font-size="18"><text x="15" y="390">CONTROL POINTS / SITE PLAN</text><text x="20" y="425">E 500000.000  N 3300000.000</text></g>
+<!-- GNSS rover, left -->
+<g stroke="url(#metal)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".88">
+ <path d="M255 420V865M255 540l-62 325M255 540l65 325" stroke-width="8"/>
+ <path d="M222 420h66l-8 70h-50z" fill="#0b2941"/>
+ <rect x="210" y="330" width="90" height="100" rx="18" fill="#103b59"/>
+ <path d="M225 330q30-58 60 0" stroke-width="9"/>
+ <path d="M255 260v-48m-25 20h50" stroke-width="7"/>
+ <path d="M238 365h34M238 390h34" stroke-width="5"/>
 </g>
-<!-- total station tripod -->
-<g transform="translate(900 170)">
- <ellipse cx="0" cy="690" rx="230" ry="35" fill="#000" opacity=".35" filter="url(#shadow)"/>
- <path d="M-20 160L-190 720M20 160L190 720M0 170L0 735" stroke="#9bbdce" stroke-width="17" stroke-linecap="round"/>
- <path d="M-190 720l-12 25m202-10 0 28m190-43 12 25" stroke="#d8edf5" stroke-width="9" stroke-linecap="round"/>
- <path d="M-105 45Q0 -15 105 45L88 175Q0 215-88 175Z" fill="url(#gold)" stroke="#ffe19a" stroke-width="7"/>
- <path d="M-95 70Q0 20 95 70L78 125Q0 165-78 125Z" fill="#163a53" stroke="#a9eaff" stroke-width="5"/>
- <circle cx="0" cy="98" r="48" fill="#061421" stroke="#63dfff" stroke-width="11"/><circle cx="0" cy="98" r="27" fill="#126b99"/><circle cx="0" cy="98" r="11" fill="#e3fbff"/>
- <path d="M-42 22L-22 -35H40L60 22" fill="url(#body)" stroke="#c9f4ff" stroke-width="5"/>
- <rect x="-63" y="160" width="126" height="42" rx="8" fill="#102d43" stroke="#ffd16b" stroke-width="5"/>
- <path d="M-90 205H90" stroke="#e7b64d" stroke-width="9"/>
+<g fill="#55e9ff" opacity=".9"><circle cx="255" cy="210" r="9"/><circle cx="255" cy="210" r="28" fill="none" stroke="#55e9ff" stroke-width="3" opacity=".65"/></g>
+<text x="110" y="930" fill="#78dfff" font-family="Arial,sans-serif" font-size="28" letter-spacing="5" opacity=".7">GNSS ROVER</text>
+<!-- total station, right -->
+<g stroke="url(#metal)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+ <path d="M1260 560 1135 965M1260 560l128 405M1260 560v405" stroke-width="9"/>
+ <path d="M1195 510h130l34 55-38 72h-130l-35-65z" fill="#0b2b45"/>
+ <path d="M1215 510v-105q0-32 33-32h48q34 0 34 32v105" fill="#123e5c"/>
+ <rect x="1215" y="385" width="118" height="78" rx="17" fill="#0b1e32"/>
+ <circle cx="1274" cy="423" r="28" fill="#06253b" stroke="#61eaff" stroke-width="7"/>
+ <circle cx="1274" cy="423" r="12" fill="url(#glass)" stroke="none"/>
+ <path d="M1260 365v-40h28v40M1230 475h90M1245 510l-12 46M1308 510l12 46" stroke-width="7"/>
+ <path d="M1260 570h-70M1260 570h70" stroke-width="6"/>
 </g>
-<!-- GNSS receiver and pole -->
-<g transform="translate(1325 260)">
- <path d="M0 130L-12 750" stroke="#d1e5ed" stroke-width="14" stroke-linecap="round"/>
- <path d="M-65 90Q-70 20 0 -10Q70 20 65 90L45 135H-45Z" fill="url(#body)" stroke="#64ddff" stroke-width="7"/>
- <ellipse cy="10" rx="57" ry="23" fill="#e2f5fb" stroke="#45bce9" stroke-width="6"/>
- <path d="M-45 75H45M-12 750l-25 42m25-42 25 42" stroke="#d4eaf3" stroke-width="7"/>
- <path d="M-95 10Q-120 -35-90 -70M95 10Q120 -35 90 -70" fill="none" stroke="#4dd6ff" stroke-width="4" stroke-dasharray="8 9"/>
+<g stroke="#51e4ff" stroke-width="3" opacity=".75"><path d="M1274 423h180M1454 423l-18-12m18 12-18 12"/><circle cx="1274" cy="423" r="54"/></g>
+<text x="1125" y="930" fill="#78dfff" font-family="Arial,sans-serif" font-size="28" letter-spacing="4" opacity=".78">TOTAL STATION</text>
+<!-- drone top center -->
+<g stroke="#55d8ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".75">
+ <path d="M700 210 620 155M700 210l80-55M700 210l-82 65M700 210l82 65"/>
+ <path d="M645 150q-42-40-75 0M755 150q42-40 75 0M645 280q-42 40-75 0M755 280q42 40 75 0" stroke-width="6"/>
+ <rect x="655" y="180" width="90" height="62" rx="23" fill="#0d3653"/>
+ <path d="M690 242v28h20v-28" stroke-width="6"/>
+ <circle cx="700" cy="270" r="12" fill="#4de6ff"/>
 </g>
-<!-- drone -->
-<g transform="translate(1280 760)" stroke="#65dfff" stroke-width="8" fill="#123b58">
- <path d="M-65 0L-20 -25H20L65 0 20 25H-20Z"/><path d="M-20 -10L-110 -65M20 -10L110 -65M-20 10L-110 65M20 10L110 65"/>
- <ellipse cx="-120" cy="-70" rx="48" ry="10"/><ellipse cx="120" cy="-70" rx="48" ry="10"/><ellipse cx="-120" cy="70" rx="48" ry="10"/><ellipse cx="120" cy="70" rx="48" ry="10"/>
- <path d="M0 25V80" /><circle cy="90" r="12" fill="#ffd56a" stroke="none"/>
+<text x="640" y="340" fill="#78dfff" font-family="Arial,sans-serif" font-size="25" letter-spacing="5" opacity=".65">UAV MAPPING</text>
+<!-- coordinate / level marks -->
+<g stroke="#4ad5fa" stroke-width="3" opacity=".5">
+ <path d="M430 520h160M510 440v160M490 520h40M510 500v40"/>
+ <path d="M900 390h120M960 330v120M940 390h40M960 370v40"/>
+ <path d="M350 650l45-26 45 26-45 26zM395 624v52"/>
+ <path d="M900 760l65-38 65 38-65 38zM965 722v76"/>
 </g>
-<g fill="#a5e9ff" font-family="monospace" font-size="22" opacity=".72"><text x="90" y="100">xHunter Surveyor / FIELD ENGINEERING</text><text x="1160" y="125">GNSS • RTK • GPS</text><text x="790" y="950">TOTAL STATION  /  TOPOGRAPHIC SURVEY</text></g>
-<rect width="1600" height="1000" fill="#020b16" opacity=".13"/>
+<g fill="#7beaff" font-family="Arial,sans-serif" font-size="22" opacity=".55">
+ <text x="420" y="490">E 500000</text><text x="870" y="300">N 3300000</text>
+</g>
 </svg>
