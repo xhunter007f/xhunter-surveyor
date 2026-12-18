@@ -71,6 +71,42 @@ body:before{background:linear-gradient(110deg,rgba(243,239,231,.82),rgba(215,185
 .record-card{background:#fffefa;border-color:#d7c6a6}
 .record-card h4{color:#172b3a}.record-card p{color:#68747b}
 @media(max-width:520px){.hero h2{color:#172b3a}}
+
+/* ELFORAT — transparent deep petrol & bronze palette; remove white surfaces */
+:root{--bg:#102b35;--panel:rgba(13,39,49,.76);--line:rgba(139,183,188,.32);--accent:#d39a62;--accent2:#2d7880;--txt:#edf3ef;--muted:#b7c8c8;--danger:#ff927e}
+body{background:#102b35;color:#edf3ef}
+body:before{background:linear-gradient(115deg,rgba(8,31,42,.70),rgba(19,65,73,.62)),url('./elforat-website-background-1920x2400.webp') center/cover no-repeat;filter:saturate(.9)}
+.top{border-bottom-color:rgba(190,211,205,.24)}
+.logo{background:linear-gradient(145deg,#d39a62,#15505a);border-color:rgba(224,190,145,.65)}
+.brand h1,.hero h2,.panel h3,.section-heading h3,.item h4,.detail-title{color:#f1e6d2}
+.brand p,.sub,.note,.hero p,.section-heading p,.item p,.empty,.footer,.stat small{color:#c0d0cf}
+.btn,.filter{background:rgba(18,55,65,.72);border-color:rgba(211,154,98,.55);color:#f0e8da;backdrop-filter:blur(10px)}
+.btn:hover{background:rgba(39,91,96,.82);border-color:#e2b47d}
+.primary,.filter.active{background:linear-gradient(120deg,#246a70,#17424e);border-color:#d39a62;color:#fff}
+.primary:hover{background:#b87945}
+.tag,.kind{color:#f0d2aa;border-color:rgba(211,154,98,.65);background:rgba(26,66,72,.76)}
+.stat,.panel{background:rgba(10,37,48,.70);border-color:rgba(157,193,190,.28);box-shadow:0 12px 32px #061c2480;backdrop-filter:blur(15px)}
+.stat:after{background:linear-gradient(90deg,#2d8990,#d39a62)}
+.stat strong,.stock-chip b,.module-kpi b{color:#f0c28e}
+.field label{color:#e1d8c7}
+.field input,.field select,.field textarea,.search{background:rgba(15,48,58,.78);border-color:rgba(164,194,190,.38);color:#f4f1e9}
+.field input::placeholder,.field textarea::placeholder,.search::placeholder{color:#a9bfbe}
+.field select option{background:#123541;color:#f4f1e9}
+.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#d39a62;box-shadow:0 0 0 3px #d39a6230}
+.photo-preview,.item-photo,.detail-photo{background:rgba(15,48,58,.72);border-color:rgba(211,154,98,.45);color:#c0d0cf}
+.item{background:linear-gradient(145deg,rgba(19,61,70,.78),rgba(12,39,51,.78));border-color:rgba(157,193,190,.3);box-shadow:0 8px 24px #061c2460}
+.item:hover{border-color:#d39a62;box-shadow:0 13px 28px #061c2480}
+.meta div,.stock-chip,.module-kpi{background:rgba(26,68,75,.68);color:#c0d0cf;border-color:rgba(157,193,190,.24)}
+.meta b{color:#f0d2aa}
+.empty{border-color:rgba(211,154,98,.5);background:rgba(13,39,49,.65)}
+.toast{background:#123e49;border-color:#d39a62}
+.category-card,.management-card{background:linear-gradient(145deg,rgba(23,73,80,.78),rgba(12,42,54,.82));border-color:rgba(157,193,190,.32);color:#f1e6d2;backdrop-filter:blur(12px)}
+.category-card:hover{border-color:#d39a62;box-shadow:0 14px 28px #061c2480}
+.category-card small,.management-card small{color:#bfd0ce}
+.category-icon{background:linear-gradient(145deg,#287b80,#b87945);color:#fff}
+.category-open,.edit-hint{color:#efbb83}
+.record-card{background:rgba(18,57,66,.78);border-color:rgba(157,193,190,.3);color:#f1e6d2;backdrop-filter:blur(12px)}
+.record-card h4{color:#f1e6d2}.record-card p{color:#c0d0cf}
 </style></head><body><div class="app">
 <header class="top"><div class="brand"><div class="logo">E</div><div><h1>شركة الفرات للتقييم والخدمات الهندسية</h1><p lang="en" dir="ltr">Elforat Valuation &amp; Engineering Services</p><p>Surveying Equipment Management</p></div></div><div class="actions"><button class="btn" id="lang">EN</button><button class="btn" id="export">تصدير Excel</button></div></header>
 <section class="hero" id="homeHero"><div><h2 data-ar="سجل الأجهزة والمعدات المساحية" data-en="Survey Equipment Register">سجل الأجهزة والمعدات المساحية</h2><p data-ar="إضافة ومتابعة الأجهزة والمشتملات في مكان واحد." data-en="Register and manage instruments and accessories in one place.">إضافة ومتابعة الأجهزة والمشتملات في مكان واحد.</p></div><span class="tag">EQUIPMENT INVENTORY</span></section>
