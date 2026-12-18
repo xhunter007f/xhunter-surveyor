@@ -1,0 +1,19 @@
+{
+  "name": "xHunter Surveyor",
+  "short_name": "xHunter Surveyor",
+  "description": "Professional surveying engineering field tools",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
