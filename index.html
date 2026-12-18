@@ -1,46 +1,34 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><title>شركة الفرات للتقييم والخدمات الهندسية | Elforat Valuation & Engineering Services</title><style>
-:root{--bg:#292b20;--panel:rgba(62,62,43,.94);--line:#77704d;--accent:#c5a66a;--accent2:#9b9b68;--txt:#f4ecd9;--muted:#d0c5a9;--danger:#e5a08b}
-*{box-sizing:border-box}
-body{position:relative;margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#77704d 0%,transparent 58%),linear-gradient(135deg,#292b20,#494431 55%,#292b20);color:var(--txt);font-family:"Tajawal","Cairo","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
-body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(115deg,rgba(35,35,24,.78),rgba(56,49,31,.58)),url('./elforat-website-background-1920x2400.webp') center/cover no-repeat;filter:sepia(.42) saturate(.72)}
-.app{position:relative;z-index:1;max-width:1180px;margin:auto;padding:20px}
-.top,.hero,.toolbar,.actions,.formactions,.filters,.itemhead,.itemactions{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.top{padding:14px 0 20px;border-bottom:1px solid rgba(197,166,106,.45)}
-.brand{display:flex;align-items:center;gap:14px}
-.logo{width:52px;height:52px;border:1px solid #d4bd88;border-radius:14px;display:grid;place-items:center;color:#292b20;font-size:27px;font-weight:900;background:linear-gradient(145deg,#e2d1a6,#a88b52);box-shadow:0 8px 28px #c5a66a33}
-.brand h1{font-size:20px;margin:0;color:#fff4dc;font-weight:800}
-.brand p,.sub,.note{color:var(--muted);font-size:13px}.brand p{margin:4px 0}
-.btn,select,input,textarea{font:inherit}
-.btn{border:1px solid #817653;border-radius:9px;background:rgba(75,70,49,.95);color:var(--txt);padding:10px 15px;cursor:pointer;transition:.2s}
-.btn:hover{border-color:#e0c58a;transform:translateY(-1px);background:#62583a}
-.primary{background:linear-gradient(110deg,#a88b52,#d1b77e);color:#28291f;border:0;font-weight:800}.danger{color:#ffc0a9}
-.hero{padding:30px 0 20px}.hero h2{margin:0;font-size:28px;color:#f8edcf;font-weight:800}.hero p{color:#d6c9a8;margin:8px 0 0;font-size:15px}
-.tag,.kind{color:#e6d3a6;border:1px solid #978257;background:#51472fa8;border-radius:5px;padding:8px 13px;font-size:11px;letter-spacing:1px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:17px}
-.stat,.panel{background:linear-gradient(145deg,rgba(74,72,51,.96),rgba(49,49,35,.96));border:1px solid rgba(177,160,112,.4);border-radius:12px;padding:17px;box-shadow:0 14px 38px #0005;backdrop-filter:blur(10px)}
-.stat{position:relative;overflow:hidden}.stat:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:linear-gradient(90deg,#c5a66a,#92936a)}
-.stat small{color:#d9cfb4;font-size:13px}.stat strong{display:block;font-size:29px;margin-top:6px;color:#e0c58a}
-.panel{margin-bottom:17px}.panel h3{margin:0 0 6px;font-size:19px;color:#f5e9ca}.sub{margin:0 0 15px}
-.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:13px;color:#e1d2ad;font-weight:600}
-.field input,.field select,.field textarea,.search{width:100%;min-width:0;background:rgba(38,39,28,.92);border:1px solid #77704d;color:var(--txt);border-radius:8px;padding:12px;outline:none}
-.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#c5b17b;box-shadow:0 0 0 3px #c5a66a22}
-.field select option{background:#343526;color:#fff}.field textarea{min-height:82px;resize:vertical}.wide{grid-column:1/-1}
-.photo-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.photo-preview{width:112px;height:86px;border:1px dashed #a99a6c;border-radius:9px;display:grid;place-items:center;overflow:hidden;background:#292b20;color:#d0c5a9;font-size:12px}.photo-preview img{width:100%;height:100%;object-fit:cover}
-.item-photo{width:100%;height:190px;object-fit:cover;border-radius:9px;margin:10px 0;border:1px solid #8b805a;cursor:pointer}.detail-photo{display:block;width:100%;max-height:560px;object-fit:contain;background:#292b20;border-radius:12px;border:1px solid #8b805a;margin:14px auto}.detail-title{font-size:25px;color:#e0c58a;margin:8px 0}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.edit-hint{font-size:12px;color:#e0c58a;margin:0 0 12px}
-.formactions{justify-content:flex-start;margin-top:15px}.toolbar{margin-bottom:12px}.search{max-width:430px}
-.filters{justify-content:flex-start;flex-wrap:wrap;margin:12px 0 16px}.filter{border:1px solid #817653;border-radius:20px;padding:8px 14px;background:#4a4732d9;color:#e7ddc3;cursor:pointer;transition:.2s}
-.filter.active{background:linear-gradient(110deg,#a88b52,#d1b77e);border-color:#d4bd88;color:#28291f;font-weight:800}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.item{background:linear-gradient(145deg,rgba(58,58,42,.98),rgba(73,68,47,.96));border:1px solid #827653;border-radius:11px;padding:15px;min-width:0;box-shadow:0 8px 24px #0004}
-.item h4{margin:0 0 5px;font-size:16px;color:#f5e9ca}.item p{font-size:13px;color:var(--muted);overflow-wrap:anywhere;margin:5px 0}
-.kind{white-space:nowrap;font-size:10px;padding:6px 10px}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:13px 0}
-.meta div{background:#55513a;padding:9px;border-radius:7px;font-size:12px;color:#e0d6bb;overflow-wrap:anywhere}.meta b{display:block;color:#e3c98f;margin-top:4px;font-size:13px}
-.itemactions{justify-content:flex-start}.itemactions .btn{font-size:12px;padding:8px 12px}
-.empty{text-align:center;padding:30px;color:#d0c5a9;border:1px dashed #92845d;border-radius:10px;background:#3b3a2aaa}
-.note{line-height:1.8}.hidden{display:none!important}.footer{text-align:center;color:#c2b797;font-size:12px;padding:20px 8px}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#514b34;border:1px solid #c5a66a;padding:12px 18px;border-radius:9px;display:none;box-shadow:0 8px 25px #0006}
-@media(max-width:750px){.app{padding:14px}.stats{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}.hero h2{font-size:24px}}
-@media(max-width:520px){.app{padding:11px}.brand{gap:10px}.brand h1{font-size:15px;line-height:1.6}.brand p{font-size:11px}.logo{width:43px;height:43px}.hero{align-items:flex-start;flex-direction:column;padding:23px 0 17px}.hero h2{font-size:21px}.formgrid{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}.search{max-width:none}.panel{padding:13px}.actions{gap:6px}.btn{padding:9px 11px}}
+:root{--bg:#e8dfcc;--panel:rgba(250,247,239,.94);--line:#c8b895;--accent:#a77b3f;--accent2:#65735b;--txt:#292c25;--muted:#68685b;--danger:#a74735}
+*{box-sizing:border-box}body{position:relative;margin:0;min-height:100vh;background:linear-gradient(135deg,#e8dfcc,#d7c9ad 55%,#eee8dc);color:var(--txt);font-family:"Tajawal","Cairo","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(110deg,rgba(239,231,213,.87),rgba(226,215,192,.80)),url('./elforat-website-background-1920x2400.webp') center/cover no-repeat;filter:saturate(.62)}
+.app{position:relative;z-index:1;max-width:1220px;margin:auto;padding:24px}
+.top,.hero,.toolbar,.actions,.formactions,.filters,.itemhead,.itemactions{display:flex;align-items:center;justify-content:space-between;gap:12px}.top{padding:15px 0 22px;border-bottom:1px solid rgba(120,105,75,.3)}
+.brand{display:flex;align-items:center;gap:15px}.logo{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;color:#f8f2e6;font-size:27px;font-weight:900;background:linear-gradient(145deg,#68765c,#354638);box-shadow:0 8px 22px #34433230;border:1px solid #879276}
+.brand h1{font-size:20px;margin:0;color:#30372d;font-weight:900}.brand p,.sub,.note{color:var(--muted);font-size:13px}.brand p{margin:4px 0}
+.btn,select,input,textarea{font:inherit}.btn{border:1px solid #c4b28e;border-radius:12px;background:#f8f4e9;color:#45483b;padding:10px 16px;cursor:pointer;transition:.2s;font-weight:650}.btn:hover{border-color:#9b7744;transform:translateY(-1px);background:#eee5d2}
+.primary{background:linear-gradient(115deg,#53664f,#354b3b);color:#fff;border:0;font-weight:800;box-shadow:0 5px 13px #354b3b25}.primary:hover{background:#2f4435;color:#fff}.danger{color:#a74735}
+.hero{padding:34px 0 22px}.hero h2{margin:0;font-size:30px;color:#30382e;font-weight:900}.hero p{color:#66695b;margin:9px 0 0;font-size:15px}
+.tag,.kind{color:#5a624b;border:1px solid #c5b58f;background:#eee6d5;border-radius:30px;padding:8px 14px;font-size:11px;font-weight:800;letter-spacing:.8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:18px}.stat,.panel{background:var(--panel);border:1px solid rgba(156,135,96,.34);border-radius:18px;padding:19px;box-shadow:0 12px 32px #594b3210;backdrop-filter:blur(12px)}
+.stat{position:relative;overflow:hidden}.stat:after{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#66785d,#c09a5d)}.stat small{color:#737365;font-size:13px;font-weight:650}.stat strong{display:block;font-size:32px;margin-top:7px;color:#53644d}
+.panel{margin-bottom:18px}.panel h3{margin:0 0 7px;font-size:19px;color:#343b31}.sub{margin:0 0 16px}
+.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:13px;color:#555b4c;font-weight:800}
+.field input,.field select,.field textarea,.search{width:100%;min-width:0;background:#fffdf8;border:1px solid #d4c8ae;color:#30352d;border-radius:11px;padding:12px 13px;outline:none;transition:.2s}.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#8b9a78;box-shadow:0 0 0 3px #71836720}
+.field select option{background:#fffdf8;color:#30352d}.field textarea{min-height:88px;resize:vertical}.wide{grid-column:1/-1}
+.photo-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.photo-preview{width:116px;height:88px;border:1px dashed #b9aa87;border-radius:12px;display:grid;place-items:center;overflow:hidden;background:#f0eadc;color:#777665;font-size:12px}.photo-preview img{width:100%;height:100%;object-fit:cover}
+.item-photo{width:100%;height:205px;object-fit:cover;border-radius:13px;margin:12px 0;border:1px solid #d1c4a8;cursor:pointer;background:#eee8da}.detail-photo{display:block;width:100%;max-height:560px;object-fit:contain;background:#f1ecdf;border-radius:16px;border:1px solid #d1c4a8;margin:16px auto}
+.detail-title{font-size:27px;color:#53644d;margin:10px 0}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}.edit-hint{font-size:12px;color:#8a6b3d;margin:0 0 13px}
+.formactions{justify-content:flex-start;margin-top:16px}.toolbar{margin-bottom:13px}.search{max-width:440px}
+.filters{justify-content:flex-start;flex-wrap:wrap;margin:13px 0 17px}.filter{border:1px solid #c9ba9b;border-radius:30px;padding:9px 15px;background:#f7f2e7;color:#5b5d50;cursor:pointer;transition:.2s;font-weight:700}.filter.active{background:#53664f;border-color:#53664f;color:#fff;font-weight:800;box-shadow:0 4px 12px #53664f25}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:linear-gradient(145deg,rgba(255,253,248,.98),rgba(246,241,230,.97));border:1px solid #d7cbb2;border-radius:17px;padding:17px;min-width:0;box-shadow:0 8px 24px #51472d0c;transition:.2s}.item:hover{transform:translateY(-2px);box-shadow:0 13px 28px #51472d16;border-color:#b7a27b}
+.item h4{margin:0 0 5px;font-size:16px;color:#30382e}.item p{font-size:13px;color:#777568;overflow-wrap:anywhere;margin:5px 0}.kind{white-space:nowrap;font-size:10px;padding:6px 11px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0}.meta div{background:#eee9dc;padding:10px;border-radius:10px;font-size:12px;color:#6a6b5e;overflow-wrap:anywhere;border:1px solid #e3dac8}.meta b{display:block;color:#39483a;margin-top:5px;font-size:13px}
+.itemactions{justify-content:flex-start;flex-wrap:wrap}.itemactions .btn{font-size:12px;padding:8px 12px}.empty{text-align:center;padding:32px;color:#777568;border:1px dashed #c2b493;border-radius:14px;background:#f7f2e8}
+.note{line-height:1.9}.hidden{display:none!important}.footer{text-align:center;color:#777568;font-size:12px;padding:23px 8px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#354b3b;color:#fff;border:1px solid #718367;padding:12px 18px;border-radius:12px;display:none;box-shadow:0 8px 25px #0002;z-index:5}
+@media(max-width:750px){.app{padding:15px}.stats{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}.hero h2{font-size:25px}}
+@media(max-width:520px){.app{padding:12px}.brand{gap:10px}.brand h1{font-size:14px;line-height:1.7}.brand p{font-size:10px}.logo{width:44px;height:44px;border-radius:14px}.hero{align-items:flex-start;flex-direction:column;padding:24px 0 18px}.hero h2{font-size:22px}.formgrid{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}.search{max-width:none}.panel{padding:14px;border-radius:15px}.actions{gap:7px}.btn{padding:9px 12px}.stat{padding:15px}.stat strong{font-size:28px}}
 </style></head><body><div class="app">
 <header class="top"><div class="brand"><div class="logo">X</div><div><h1>شركة الفرات للتقييم والخدمات الهندسية</h1><p lang="en" dir="ltr">Elforat Valuation &amp; Engineering Services</p><p>Surveying Equipment Management</p></div></div><div class="actions"><button class="btn" id="lang">EN</button><button class="btn" id="export">تصدير CSV</button></div></header>
 <section class="hero" id="homeHero"><div><h2 data-ar="سجل الأجهزة والمعدات المساحية" data-en="Survey Equipment Register">سجل الأجهزة والمعدات المساحية</h2><p data-ar="إضافة ومتابعة الأجهزة والمشتملات في مكان واحد." data-en="Register and manage instruments and accessories in one place.">إضافة ومتابعة الأجهزة والمشتملات في مكان واحد.</p></div><span class="tag">EQUIPMENT INVENTORY</span></section>
