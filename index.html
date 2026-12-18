@@ -107,6 +107,50 @@ body:before{background:linear-gradient(115deg,rgba(8,31,42,.70),rgba(19,65,73,.6
 .category-open,.edit-hint{color:#efbb83}
 .record-card{background:rgba(18,57,66,.78);border-color:rgba(157,193,190,.3);color:#f1e6d2;backdrop-filter:blur(12px)}
 .record-card h4{color:#f1e6d2}.record-card p{color:#c0d0cf}
+
+/* ELFORAT — lighter desert-glass theme; reveal more of the background */
+:root{--bg:#393b39;--panel:rgba(39,43,42,.58);--line:rgba(225,207,174,.34);--accent:#d6b98d;--accent2:#718c88;--txt:#f4eee3;--muted:#d0c8b9;--danger:#f09b88}
+body{background:#343937;color:#f4eee3}
+body:before{background:linear-gradient(115deg,rgba(28,35,34,.34),rgba(52,54,48,.24)),url('./elforat-website-background-1920x2400.webp') center/cover no-repeat;filter:saturate(.98) brightness(1.04)}
+.top{border-bottom-color:rgba(232,216,188,.28)}
+.logo{width:48px;height:48px;border-radius:15px;font-size:23px;background:linear-gradient(145deg,#b99b70,#485c59);border:1px solid rgba(232,216,188,.68);box-shadow:0 6px 16px #161b1a55}
+.brand h1,.hero h2,.panel h3,.section-heading h3,.item h4,.detail-title{color:#f4e7d1}
+.brand p,.sub,.note,.hero p,.section-heading p,.item p,.empty,.footer,.stat small{color:#ded5c5}
+.btn,.filter{background:rgba(42,49,47,.68);border-color:rgba(216,190,150,.55);color:#f4eee3;backdrop-filter:blur(8px)}
+.btn:hover{background:rgba(91,99,88,.78);border-color:#e0c59b}
+.primary,.filter.active{background:linear-gradient(120deg,#657b73,#394d4a);border-color:#d6b98d;color:#fff}
+.primary:hover{background:#9b7954}
+.tag,.kind{color:#f0d8b5;border-color:rgba(216,190,150,.62);background:rgba(48,57,53,.72)}
+.stat,.panel{background:rgba(39,45,43,.57);border-color:rgba(225,207,174,.3);box-shadow:0 10px 28px #151a1880;backdrop-filter:blur(10px)}
+.stat:after{background:linear-gradient(90deg,#8da49a,#d6b98d)}
+.stat strong,.stock-chip b,.module-kpi b{color:#ead0a8}
+.field label{color:#eee2ce}
+.field input,.field select,.field textarea,.search{background:rgba(35,44,42,.72);border-color:rgba(218,204,179,.4);color:#f7f1e7}
+.field input::placeholder,.field textarea::placeholder,.search::placeholder{color:#c8c1b4}
+.field select option{background:#303936;color:#f7f1e7}
+.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#d6b98d;box-shadow:0 0 0 3px #d6b98d30}
+.photo-preview,.item-photo,.detail-photo{background:rgba(35,44,42,.58);border-color:rgba(216,190,150,.45);color:#ded5c5}
+.item{background:linear-gradient(145deg,rgba(55,64,59,.66),rgba(35,43,41,.66));border-color:rgba(225,207,174,.3);box-shadow:0 8px 22px #151a1860}
+.item:hover{border-color:#d6b98d;box-shadow:0 12px 25px #151a1880}
+.meta div,.stock-chip,.module-kpi{background:rgba(62,72,65,.66);color:#ded5c5;border-color:rgba(225,207,174,.25)}
+.meta b{color:#f0d8b5}
+.empty{border-color:rgba(216,190,150,.5);background:rgba(39,45,43,.55)}
+.toast{background:#394d4a;border-color:#d6b98d}
+.category-card,.management-card{background:linear-gradient(145deg,rgba(62,73,66,.68),rgba(37,46,43,.72));border-color:rgba(225,207,174,.34);color:#f4e7d1;backdrop-filter:blur(9px)}
+.category-card:hover{border-color:#d6b98d;box-shadow:0 12px 25px #151a1880}
+.category-card small,.management-card small{color:#ded5c5}
+.category-icon{min-width:40px;height:36px;padding:0 7px;border-radius:10px;font-size:12px;background:linear-gradient(145deg,#718c82,#9b7954);color:#fff}
+.management-card{padding:14px;gap:7px;font-size:13px}
+.management-card strong{font-size:14px}
+.management-card small{font-size:11px}
+.category-card{gap:7px;padding:16px}
+.category-card strong{font-size:15px}
+.category-card small,.category-open{font-size:11px}
+.personnel-home .category-icon{min-width:38px;height:34px;font-size:12px}
+.record-card{background:rgba(43,53,49,.7);border-color:rgba(225,207,174,.32);color:#f4e7d1;backdrop-filter:blur(9px)}
+.record-card h4{color:#f4e7d1}.record-card p{color:#ded5c5}
+@media(max-width:520px){.logo{width:40px;height:40px;font-size:20px;border-radius:13px}.category-card{padding:14px}.management-card{padding:12px}}
+
 </style></head><body><div class="app">
 <header class="top"><div class="brand"><div class="logo">E</div><div><h1>شركة الفرات للتقييم والخدمات الهندسية</h1><p lang="en" dir="ltr">Elforat Valuation &amp; Engineering Services</p><p>Surveying Equipment Management</p></div></div><div class="actions"><button class="btn" id="lang">EN</button><button class="btn" id="export">تصدير Excel</button></div></header>
 <section class="hero" id="homeHero"><div><h2 data-ar="سجل الأجهزة والمعدات المساحية" data-en="Survey Equipment Register">سجل الأجهزة والمعدات المساحية</h2><p data-ar="إضافة ومتابعة الأجهزة والمشتملات في مكان واحد." data-en="Register and manage instruments and accessories in one place.">إضافة ومتابعة الأجهزة والمشتملات في مكان واحد.</p></div><span class="tag">EQUIPMENT INVENTORY</span></section>
