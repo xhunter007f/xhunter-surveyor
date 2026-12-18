@@ -1,7 +1,7 @@
 {
-  "name": "xHunter Surveyor",
-  "short_name": "xHunter Surveyor",
-  "description": "Professional surveying engineering field tools",
+  "name": "شركة الفرات للتقييم والخدمات الهندسية | Al Furat Valuation & Engineering Services",
+  "short_name": "الفرات للمساحة",
+  "description": "نظام إدارة الأجهزة والمعدات المساحية | Surveying Equipment Management",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
